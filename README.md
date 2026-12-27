@@ -20,7 +20,7 @@ Welcome to the open academic resource hub by **[ResearchPilot](https://www.resea
 1. [Best Offline Alternative to Overleaf for Windows, macOS & Linux](https://www.researchpilot.co.in/guides/offline-overleaf-alternative-latex-editor-windows)
 2. [How to Verify DOIs & Detect Fake / Hallucinated References](https://www.researchpilot.co.in/guides/verify-doi-citations-detect-fake-references)
 3. [1-Click IEEE, Springer LNCS, Elsevier, ACM & MDPI LaTeX Template Switcher](https://www.researchpilot.co.in/guides/switch-ieee-springer-elsevier-acm-latex-templates)
-4. [66-Point Ph.D. Thesis Compliance & Submission Checklist (IIT, NIT, UGC India)](https://www.researchpilot.co.in/guides/phd-thesis-compliance-checklist-india)
+4. [66-Point Ph.D. Thesis Compliance & Submission Checklist ](https://www.researchpilot.co.in/guides/phd-thesis-compliance-checklist-india)
 5. [How to Avoid Journal Desk Rejection in Scopus & SCI Journals](https://www.researchpilot.co.in/guides/avoid-journal-desk-rejection-scopus-sci)
 6. [Convert Word (.docx) Manuscripts to IEEE/Springer/Elsevier LaTeX](https://www.researchpilot.co.in/guides/convert-word-docx-to-latex-ieee-springer-elsevier)
 7. [Python-to-TeX & Offline Image-to-LaTeX Equation Converters](https://www.researchpilot.co.in/guides/python-to-latex-and-image-to-latex-offline)
